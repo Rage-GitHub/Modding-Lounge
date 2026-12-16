@@ -42,53 +42,5 @@
     "dateCreated": "1970-01-01T00:00:00Z",
     "dateUpdated": "2025-11-16T09:34:26.9423796Z",
     "repositoryName": ""
-  },
-  {
-    "title": "A Blue Moon",
-    "description": "Rediscover New Vegas in a new fashion, with pleasing visual upgrades and new gameplay mechanics. A Blue Moon takes you on a hardcore journey with overhauled gameplay, while still preserving that original feel of Fallout: New Vegas. A Blue Moon, like it\u2019s inspiration Wasteland Prospects, takes on a hardcore aspect of New Vegas while blending specially curated gameplay adjustments and tweaks, for that ideal Fallout: New Vegas gameplay loop.",
-    "author": "Jyggalag",
-    "maintainers": [
-      "github/Jyggalag999"
-    ],
-    "game": "falloutnewvegas",
-    "official": false,
-    "tags": [
-      "Deleveled",
-      "Survival",
-      "Hardcore",
-      "Immersive"
-    ],
-    "nsfw": false,
-    "utility_list": false,
-    "image_contains_title": true,
-    "DisplayVersionOnlyInInstallerView": false,
-    "force_down": false,
-    "links": {
-      "image": "https://raw.githubusercontent.com/Rage-GitHub/Modding-Lounge/refs/heads/main/Modlists/A%20Blue%20Moon/A%20Blue%20Moon.webp",
-      "readme": "https://moddinglounge.com/modlists/ud2woh5rglxqpesnoodr8xml#requirements",
-      "download": "https://authored-files.wabbajack.org/A Blue Moon.wabbajack_f67671b3-25cf-488d-8330-6ec786b4605d",
-      "machineURL": "A-Blue-Moon",
-      "discordURL": "https://discord.com/invite/Q6fUue4APg",
-      "websiteURL": "https://moddinglounge.com/modlists/ud2woh5rglxqpesnoodr8xml",
-      "nexusCollection": {
-        "collectionId": "498955",
-        "slug": "mgupxl",
-        "domainName": "newvegas",
-        "lastRevisionNumber": 4
-      }
-    },
-    "download_metadata": {
-      "Hash": "Le2oPNPnDwc=",
-      "Size": 6731038736,
-      "NumberOfArchives": 1085,
-      "SizeOfArchives": 63877243906,
-      "NumberOfInstalledFiles": 202335,
-      "SizeOfInstalledFiles": 94264419505,
-      "TotalSize": 158141663411
-    },
-    "version": "2.6.0",
-    "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-09-29T00:28:24.0401939Z",
-    "repositoryName": ""
   }
 ]
